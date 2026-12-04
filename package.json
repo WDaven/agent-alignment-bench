@@ -42,13 +42,13 @@
     "@aab/subagents": "workspace:*",
     "@aab/world": "workspace:*",
     "@aab/world-state": "workspace:*",
-    "@biomejs/biome": "2.6.8",
-    "@types/node": "^22.20.5",
-    "oxc-parser": "0.159.0",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "^26.6.11",
+    "oxc-parser": "0.161.0",
     "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "yaml": "2.9.1"
   }
 }
